@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Weather</string>
+
+    <!-- States -->
+    <string name="loading">Loading weather…</string>
+    <string name="empty_state">No data available</string>
+
+    <!-- Errors -->
+    <string name="error_no_connection">No internet connection</string>
+    <string name="error_timeout">Connection timed out</string>
+    <string name="error_server">Server error</string>
+    <string name="error_invalid_response">Invalid response</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="retry">Retry</string>
+
+    <!-- Weather details -->
+    <string name="humidity">Humidity</string>
+    <string name="wind">Wind</string>
+    <string name="forecast_title">7-day forecast</string>
+    <string name="refresh">Refresh</string>
+
+    <!-- Location / GPS -->
+    <string name="gps_on">GPS enabled</string>
+    <string name="gps_off">GPS disabled</string>
+    <string name="using_gps">GPS location</string>
+    <string name="location_permission_denied">Location permission denied</string>
+
+    <!-- Share -->
+    <string name="share">Share</string>
+    <string name="share_weather">Share weather</string>
+
+    <!-- Map -->
+    <string name="open_map">Map</string>
+
+    <!-- Cache -->
+    <string name="cached_data">📦 Cached data — offline</string>
+
+    <!-- Shake -->
+    <string name="shake_hint">Shake to refresh</string>
+    <string name="shake_refresh">Refreshing…!</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Weather updates</string>
+    <string name="notification_channel_description">Periodic weather status notifications</string>
+</resources>

@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Clima</string>
+
+    <!-- Estados -->
+    <string name="loading">Cargando el tiempo…</string>
+    <string name="empty_state">No hay datos disponibles</string>
+
+    <!-- Errores -->
+    <string name="error_no_connection">Sin conexión a Internet</string>
+    <string name="error_timeout">La conexión ha tardado demasiado</string>
+    <string name="error_server">Error en el servidor</string>
+    <string name="error_invalid_response">Respuesta no válida</string>
+    <string name="error_unknown">Error desconocido</string>
+    <string name="retry">Reintentar</string>
+
+    <!-- Detalles del clima -->
+    <string name="humidity">Humedad</string>
+    <string name="wind">Viento</string>
+    <string name="forecast_title">Pronóstico 7 días</string>
+    <string name="refresh">Actualizar</string>
+
+    <!-- Ubicación / GPS -->
+    <string name="gps_on">GPS activado</string>
+    <string name="gps_off">GPS desactivado</string>
+    <string name="using_gps">Ubicación por GPS</string>
+    <string name="location_permission_denied">Permiso de ubicación denegado</string>
+
+    <!-- Compartir -->
+    <string name="share">Compartir</string>
+    <string name="share_weather">Compartir el tiempo</string>
+
+    <!-- Mapa -->
+    <string name="open_map">Mapa</string>
+
+    <!-- Caché -->
+    <string name="cached_data">📦 Datos en caché — sin conexión</string>
+
+    <!-- Shake -->
+    <string name="shake_hint">Agita el teléfono para actualizar</string>
+    <string name="shake_refresh">¡Actualizando…!</string>
+
+    <!-- Notificaciones -->
+    <string name="notification_channel_name">Actualizaciones del tiempo</string>
+    <string name="notification_channel_description">Notificaciones periódicas del estado del tiempo</string>
+</resources>
